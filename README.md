@@ -1,2 +1,5 @@
-# dependabot-demo
-Demo project for Dependabot security updates
+# Dependabot Demo Project
+
+This repository demonstrates Dependabot security updates.
+
+**Student email**: 23f3003360@ds.study.iitm.ac.in
